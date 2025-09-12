@@ -19,14 +19,14 @@
 ---
 
 ## Ionite Reactor
-- **Fuel**:  
-  - Liquid Nitrogen  
-  - Plasma  
-- **Energy Output**:  
+- **Cooling/Heating**:
+  - Liquid Nitrogen
+  - Plasma
+- **Energy Output**:
   - Ionite FE
   - Minimal FE
-- **Notes**:  
-  - Ionite FE must be converted via the [Ionite Converter](./Machines) to standard FE.  
+- **Notes**:
+  - Ionite FE must be converted via the [Ionite Converter](./Machines) to standard FE.
 
 [Ionite Reactor](https://github.com/AgentSplinter/Ionite-Powered/blob/main/Videos/Ionite%20Reactor.gif)
 
