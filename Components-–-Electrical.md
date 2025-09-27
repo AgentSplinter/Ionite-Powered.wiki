@@ -1,29 +1,37 @@
-# Components – Electrical
+# Electrical Components
 
-Beyond alloys, Ionite Powered introduces a range of specialized components designed for high-tech machinery and advanced crafting. These parts are the backbone of late-game automation, power systems, and reactor technology.
+Electrical components form the backbone of most advanced machines in **Ionite Powered**.  
+They provide the logic, regulation, and control needed to operate everything from fluid processors to reactors.  
 
 ---
+## Transformers
+Used to step energy up or down, allowing machines to handle different voltages safely.
 
-## Netherstar CPU
-- **Type**: Processing Unit  
-- **Properties**: Extremely fast and stable, powered by Netherstar energy.  
-- **Uses**: Core logic for advanced machines and reactors.  
-- **Notes**: A key step up from traditional processors.
+## Silicon Board
+A processed base material used to assemble advanced circuits and computers.
 
-## Netherstar Processor
-- **Type**: Advanced Processor  
-- **Properties**: Optimized for complex multi-tasking in high-energy environments.  
-- **Uses**: Required for building late-game control systems.  
-- **Notes**: Works alongside or in combination with Netherstar CPUs.
+## Rectifiers
+Convert alternating current (AC) into direct current (DC).
 
-## Composite Insulator
-- **Type**: Energy Regulation Component  
-- **Properties**: Functions similarly to inductors or capacitors, insulating and balancing current.  
-- **Uses**: Essential for stabilizing machinery and preventing energy feedback.  
-- **Notes**: Often paired with processors to create safe, stable circuits.
+## Micro Computer
+A small computing unit capable of running machine logic.
 
-## Thyristor
-- **Type**: Integrated Circuit  
-- **Properties**: A combined component that merges CPU, inductor, and other functions into one.  
-- **Uses**: Late-game machines, compact reactor modules, and advanced automation.  
-- **Notes**: Reduces the need for multiple separate parts by acting as an “all-in-one” chip.
+## Thyristors
+A compact semiconductor component used for controlling large amounts of power.
+
+## Fan
+A cooling component for machines and reactors.
+
+## Servo Motor
+A precision motor that allows fine control over moving parts.  
+
+## Control Computer
+The central unit for complex machines, capable of coordinating multiple subsystems.
+
+## Compressor
+Compresses gases or fluids for use in other machines.
+
+## Port
+A modular connection point that allows machines to interface with external systems.
+
+---
