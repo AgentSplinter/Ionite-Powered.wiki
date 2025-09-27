@@ -35,3 +35,8 @@ Compresses gases or fluids for use in other machines.
 A modular connection point that allows machines to interface with external systems.
 
 ---
+
+## Notes
+- Recipes for each component can be viewed in-game through JEI/EMI.  
+- Some components have multiple tiers of it between Iron > Brass > Gold  > Diamond > Wuffram
+- Every component has direct compat with other popular tech mods
