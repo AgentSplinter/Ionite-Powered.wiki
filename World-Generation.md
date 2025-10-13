@@ -7,7 +7,7 @@
   - **Energy Computer Systems** - each holds one **Ionite Rod**.  
 - **Notes**: A key structure for obtaining Phase Crystals and early Ionite materials.  
 
-[Crashed Spaceship Image](https://github.com/AgentSplinter/Ionite-Powered/blob/main/Images/dev.png)
+![Crashed Spaceship Image](https://raw.githubusercontent.com/AgentSplinter/Ionite-Powered/refs/heads/main/Images/crashed_ship.png)
 
 ---
 
@@ -17,7 +17,7 @@
   - Same loot and mechanics as the **Crashed Spaceship**.  
 - **Notes**: A key structure for obtaining Phase Crystals and early Ionite materials.  
 
-[Sunken Crashed Spaceship Image](https://github.com/AgentSplinter/Ionite-Powered/blob/main/Images/dev.png)
+![Sunken Crashed Spaceship Image](https://raw.githubusercontent.com/AgentSplinter/Ionite-Powered/refs/heads/main/Images/sunken_crashed_ship.png)
 
 ---
 
@@ -28,7 +28,7 @@
   - Random cargo.  
   - Chance of **Ionite Rods**.  
 
-[Cargo Bay Image](https://github.com/AgentSplinter/Ionite-Powered/blob/main/Images/dev.png)
+![Cargo Bay Image](https://raw.githubusercontent.com/AgentSplinter/Ionite-Powered/refs/heads/main/Images/cargo_wreck.png)
 
 ---
 
