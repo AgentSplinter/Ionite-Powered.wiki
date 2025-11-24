@@ -6,7 +6,7 @@
 
 ## Disclaimer
 
-This wiki is for the 2.0+ version of the mod
+This wiki is for the 1.1.9+ version of the mod
 (Currently unreleased)
 
 ---
