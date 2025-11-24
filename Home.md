@@ -7,7 +7,6 @@
 ## Disclaimer
 
 This wiki is for the 1.1.9+ version of the mod
-(Currently unreleased)
 
 ---
 
